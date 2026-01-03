@@ -1,0 +1,136 @@
+*{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    box-sizing: border-box;
+    padding: none;
+    margin: none;
+}
+
+
+.full_container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100vw;
+    height: 100vh;
+}
+
+.container{   
+    width:400px;
+    height:auto;
+    border: 1px solid rgba(165, 164, 164,0.5);
+    border-radius: 20px;
+    box-shadow: 4px 4px 10px rgba(151, 149, 149, 0.4);
+}
+
+.top_image{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.cover_blue{
+    width:100%;
+    height:150px;
+    background: rgb(114, 182, 228);
+    border:none;
+    border-radius:20px 20px 0px 0px ;
+}
+
+.person_face{
+    width:120px;
+    height:120px;
+    object-fit: contain;
+    border-radius: 50%;
+    padding: 3px;
+    background-color: white;
+    border:4px solid rgb(114, 182, 228);
+    margin-top: -100px;
+}
+
+.text_content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.workon{
+    margin: 15px 0px 0px 0px;
+    text-align: center;
+    font-size: 22px;
+}
+
+.works{
+    margin-top: 2px;
+    color: gray;
+    margin-bottom: 25px;
+    
+}
+
+.grp_img{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    
+    gap:10px;
+    margin-bottom:15px ;
+}
+
+.grp_img img{
+    width:40px;
+    height:40px;
+    opacity: 0.7;
+}
+
+.extra_information{
+    width:40%;
+    display: grid;
+    grid-template-columns: 1fr 0.001fr 1fr 0.001fr 1fr;   
+}
+
+.extra_information p{
+    text-align: center;
+    color: grey;
+}
+
+.slash{
+    color:grey;
+}
+
+.button_container{
+    margin-top: 5px;
+}
+
+.subscribe{
+   height: 40px;
+   width: 100px;
+   font-size: 15px;
+   margin:5px;
+   background-color: red; 
+   border: none;
+   border-radius: 5px;
+   color:white;
+}
+
+.subscribe:hover{
+  background-color: rgb(242, 83, 83);
+}
+
+.message{
+   height: 40px;
+   width: 100px;
+   margin:5px;
+   font-size: 15px;
+   background-color: rgb(37, 230, 27); 
+   border:none;
+   border-radius: 5px;
+   color:white;
+}
+
+.message:hover{
+    background-color:rgb(94, 234, 86);
+}
+
+
+
